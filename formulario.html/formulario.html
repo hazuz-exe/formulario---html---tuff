@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario tuff</title>
+</head>
+<body>
+    <h1>Formulario tuff</h1>
+    <h2>Basic information</h2>
+    <form action="processar_formulario.php" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" required><br><br>
+
+        <label for="confirmar senha">Confirmar Senha:</label>
+        <input type="password" id="confirmar senha" name="confirmar senha" required><br><br>
+
+        <h2>Personal Information</h2>
+
+         <label for="Data">Data:</label>
+        <input type="date" name="Data">
+
+        <label for="Age">Idade:</label>
+        <input type="number" id="Age" name="Age" required min="0" max="120"><br><br>
+
+        <label for="Color">Cor Favorita:</label>
+        <input type="color" id="Color" name="Color"><br><br>
+
+        <h2>Preferences</h2>
+        <label for="Gender">Gênero:</label>
+        <select id="Gender" name="Gender">
+            <option value="masculino">Masculino</option>
+            <option value="feminino">Feminino</option>
+            <option value="outro">Outro</option>
+        </select>
+
+        <label for="Preferences">Preferências:</label>
+        <input type="checkbox" name="Esporte" value="Esporte"> Esporte
+        <input type="checkbox" name="Musica" value="Musica"> Música
+        <input type="checkbox" name="Arte" value="Arte"> Arte
+
+        <label for="Arquivos">Arquivos:</label>
+        <input type="file" name="" id="">
+    </form>
+
+</body>
+</html>
